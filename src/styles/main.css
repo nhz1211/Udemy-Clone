@@ -1,0 +1,322 @@
+/* ===========================
+   UDEMY COLOR PALETTE
+=========================== */
+:root {
+  --primary: #5624d0;
+  --primary-hover: #401b9c;
+  --text-dark: #1c1d1f;
+  --text-gray: #6a6f73;
+  --bg-light: #f7f9fa;
+  --border: #d1d7dc;
+  --white: #ffffff;
+  --font-main: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-main);
+}
+
+body {
+  background: var(--white);
+  color: var(--text-dark);
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.btn.primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn.ghost {
+  border: 1px solid var(--text-dark);
+  background: var(--white);
+  color: var(--text-dark);
+}
+
+.btn.ghost:hover {
+  background: var(--bg-light);
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.nav-center input {
+  width: 350px;
+  padding: 10px 14px;
+  border-radius: 25px;
+  border: 1px solid var(--border);
+  background: #f2f3f5;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 40px;
+  background: #e7d8f7;
+}
+
+.hero-left {
+  max-width: 480px;
+}
+
+.hero-left h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  color: var(--text-gray);
+  margin-bottom: 24px;
+}
+
+.hero-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.hero-search input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.hero-promo {
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.hero-right img {
+  width: 600px;
+  border-radius: 8px;
+}
+
+/* ===========================
+   CATEGORY SECTION
+=========================== */
+.categories {
+  padding: 40px;
+}
+
+.categories-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.categories-header p {
+  color: var(--text-gray);
+  margin: 8px 0 20px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tab {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tab:hover {
+  border-color: var(--text-dark);
+  color: var(--primary);
+}
+
+/* ===========================
+   COURSE CARD
+=========================== */
+.courses-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.course-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--white);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.course-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.course-thumb {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.course-info {
+  padding: 12px;
+}
+
+.course-info h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.course-author {
+  font-size: 14px;
+  color: var(--text-gray);
+  margin: 4px 0;
+}
+
+.course-meta {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.course-price {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ===========================
+   AI SECTION
+=========================== */
+.ai-section {
+  background: #e7d8f7;
+  padding: 50px 40px;
+  margin-top: 40px;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.section-description {
+  color: var(--text-gray);
+  margin: 10px 0 20px;
+}
+
+.features-list {
+  margin-bottom: 20px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-gray);
+  margin-bottom: 8px;
+}
+
+.checkmark.checked {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.ai-cta-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ===========================
+   TRUSTED COMPANIES
+=========================== */
+.trusted {
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.trusted h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.trusted-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.trusted-logos img {
+  filter: grayscale(100%);
+  width: 50px;
+  opacity: 0.9;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.trusted-logos img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
